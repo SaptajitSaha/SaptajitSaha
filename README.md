@@ -173,16 +173,16 @@ Nidarr is a **hackathon prototype**, not a production safety service. Its curren
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-│ 1. ⭐ Starred [LookoutMason/lossless-scaling-fps-booster](https://github.com/LookoutMason/lossless-scaling-fps-booster)<br>
-│ 2. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/Nidarr/releases/tag/v1.0.0) in [SaptajitSaha/Nidarr](https://github.com/SaptajitSaha/Nidarr)<br>
-│ 3. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/Saptajit-Personal-Portfolio/releases/tag/v1.0.0) in [SaptajitSaha/Saptajit-Personal-Portfolio](https://github.com/SaptajitSaha/Saptajit-Personal-Portfolio)<br>
-│ 4. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/skills-introduction-to-github/releases/tag/v1.0.0) in [SaptajitSaha/skills-introduction-to-github](https://github.com/SaptajitSaha/skills-introduction-to-github)<br>
-│ 5. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/pujo-sahayak/releases/tag/v1.0.0) in [SaptajitSaha/pujo-sahayak](https://github.com/SaptajitSaha/pujo-sahayak)<br>
-│ 6. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/Hangla-Coders-SIH2026174/releases/tag/v1.0.0) in [SaptajitSaha/Hangla-Coders-SIH2026174](https://github.com/SaptajitSaha/Hangla-Coders-SIH2026174)<br>
+│ 1. ⭐ Starred [kntjspr/telegram-clone](https://github.com/kntjspr/telegram-clone)<br>
+│ 2. ⭐ Starred [LookoutMason/lossless-scaling-fps-booster](https://github.com/LookoutMason/lossless-scaling-fps-booster)<br>
+│ 3. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/Nidarr/releases/tag/v1.0.0) in [SaptajitSaha/Nidarr](https://github.com/SaptajitSaha/Nidarr)<br>
+│ 4. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/Saptajit-Personal-Portfolio/releases/tag/v1.0.0) in [SaptajitSaha/Saptajit-Personal-Portfolio](https://github.com/SaptajitSaha/Saptajit-Personal-Portfolio)<br>
+│ 5. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/skills-introduction-to-github/releases/tag/v1.0.0) in [SaptajitSaha/skills-introduction-to-github](https://github.com/SaptajitSaha/skills-introduction-to-github)<br>
+│ 6. 🏷️ Released [v1.0.0](https://github.com/SaptajitSaha/pujo-sahayak/releases/tag/v1.0.0) in [SaptajitSaha/pujo-sahayak](https://github.com/SaptajitSaha/pujo-sahayak)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: Monday, December 7th, 2026, 4:52:39 PM
+Last updated: Tuesday, December 8th, 2026, 6:06:21 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ### WakaTime coding stats
