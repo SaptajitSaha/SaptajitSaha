@@ -18,34 +18,6 @@
 
 ---
 
-<div align="center">
-
-## `> whoami`
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│ $ whoami                                                     │
-│                                                              │
-│  SaptajitSaha                                                │
-│  ──────────────────────────────────────────────────────────  │
-│  ROLE       → 2nd Year @ IIT Madras                          │
-│  DEGREE     → BS in Data Science & Applications              │
-│  TARGET     → Data Scientist / ML Engineer                   │
-│  INTERESTS  → Data Science • AI/ML                           │
-│  BUILDING   → Useful products, not just demos                │
-│  OFFLINE    → Vibecoding • Running • Powerlifting            │
-│                                                              │
-│  status: learning                                            │
-│  mode:   building                                            │
-└──────────────────────────────────────────────────────────────┘
-```
-  
-> I like turning messy ideas into things people can actually use. Right now, I'm sharpening my foundations in data, statistics, programming and machine learning while building products along the way.
-
-</div>
-
----
-
 ## `// things i care about`
 
 <p align="center">
