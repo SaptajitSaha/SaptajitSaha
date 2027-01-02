@@ -145,16 +145,16 @@ Nidarr is a **hackathon prototype**, not a production safety service. Its curren
 ### Recent activity
 
 <!--RECENT_ACTIVITY:start-->
-│ 1. ⭐ Starred [LimestoneSharkRaid11/kms-auto-windows-10-11](https://github.com/LimestoneSharkRaid11/kms-auto-windows-10-11)<br>
-│ 2. ⭐ Starred [firegeckosack/chat-gpt-codex-jailbreak-2027](https://github.com/firegeckosack/chat-gpt-codex-jailbreak-2027)<br>
-│ 3. ⭐ Starred [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br>
-│ 4. ⭐ Starred [BarbRollerLeap/openai-chat-gpt-6-jaibreak](https://github.com/BarbRollerLeap/openai-chat-gpt-6-jaibreak)<br>
-│ 5. ⭐ Starred [Pebblepleportray/snipegenius-tokensniffer](https://github.com/Pebblepleportray/snipegenius-tokensniffer)<br>
-│ 6. 🍴 Forked [SaptajitSaha/unlimited-ticktick-windows](https://github.com/SaptajitSaha/unlimited-ticktick-windows) from [yazdipour/unlimited-ticktick-windows](https://github.com/yazdipour/unlimited-ticktick-windows)<br>
+│ 1. ⭐ Starred [BrightJailer/kms-office-activator](https://github.com/BrightJailer/kms-office-activator)<br>
+│ 2. ⭐ Starred [LimestoneSharkRaid11/kms-auto-windows-10-11](https://github.com/LimestoneSharkRaid11/kms-auto-windows-10-11)<br>
+│ 3. ⭐ Starred [firegeckosack/chat-gpt-codex-jailbreak-2027](https://github.com/firegeckosack/chat-gpt-codex-jailbreak-2027)<br>
+│ 4. ⭐ Starred [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br>
+│ 5. ⭐ Starred [BarbRollerLeap/openai-chat-gpt-6-jaibreak](https://github.com/BarbRollerLeap/openai-chat-gpt-6-jaibreak)<br>
+│ 6. ⭐ Starred [Pebblepleportray/snipegenius-tokensniffer](https://github.com/Pebblepleportray/snipegenius-tokensniffer)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last updated: Saturday, January 2nd, 2027, 8:27:33 AM
+Last updated: Saturday, January 2nd, 2027, 3:20:51 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ### WakaTime coding stats
